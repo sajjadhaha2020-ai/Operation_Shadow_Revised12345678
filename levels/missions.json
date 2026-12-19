@@ -1,0 +1,47 @@
+[
+  {
+    "name": "ABANDONED OUTPOST",
+    "story": "Infiltrate the abandoned outpost and clear its defenders.",
+    "ground": "#404839",
+    "wall": "#68705c",
+    "count": 10,
+    "seed": 17,
+    "pattern": 0
+  },
+  {
+    "name": "INDUSTRIAL DISTRICT",
+    "story": "Break through warehouses and destroy enemy positions.",
+    "ground": "#44494b",
+    "wall": "#747674",
+    "count": 14,
+    "seed": 28,
+    "pattern": 1
+  },
+  {
+    "name": "URBAN BATTLEFIELD",
+    "story": "Clear hostile streets and reach the survivor route.",
+    "ground": "#41444b",
+    "wall": "#777879",
+    "count": 18,
+    "seed": 49,
+    "pattern": 2
+  },
+  {
+    "name": "RESEARCH FACILITY",
+    "story": "Fight through the research facility to recover intelligence.",
+    "ground": "#34474a",
+    "wall": "#688384",
+    "count": 22,
+    "seed": 65,
+    "pattern": 3
+  },
+  {
+    "name": "ENEMY STRONGHOLD",
+    "story": "Storm the stronghold and defeat the commander.",
+    "ground": "#4a3939",
+    "wall": "#785958",
+    "count": 26,
+    "seed": 83,
+    "pattern": 4
+  }
+]

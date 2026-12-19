@@ -1,0 +1,33 @@
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+
+PASS main menu loads
+PASS five mission definitions loaded
+PASS story menu
+PASS workshop menu
+PASS stage 1 loads with enemies
+PASS stage 1 two players exist
+PASS stage 1 obstacle collision
+PASS stage 1 projectile obstacle test
+PASS stage 2 loads with enemies
+PASS stage 2 two players exist
+PASS stage 2 obstacle collision
+PASS stage 2 projectile obstacle test
+PASS stage 3 loads with enemies
+PASS stage 3 two players exist
+PASS stage 3 obstacle collision
+PASS stage 3 projectile obstacle test
+PASS stage 4 loads with enemies
+PASS stage 4 two players exist
+PASS stage 4 obstacle collision
+PASS stage 4 projectile obstacle test
+PASS stage 5 loads with enemies
+PASS stage 5 two players exist
+PASS stage 5 obstacle collision
+PASS stage 5 projectile obstacle test
+PASS shooting creates projectile
+PASS health pickup
+PASS reload
+PASS game-over menu
+PASS completion unlocks next stage
+PASS save file exists
+SMOKE TEST END
